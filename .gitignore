@@ -7,12 +7,10 @@ __pycache__/
 *.py[cod]
 *.pyd
 
-# 本地依赖（随附的 llama.cpp 推理库）
-vendor/
+# 本地依赖：llama.cpp 推理库 + diskcache（网页版对话必需，已随仓库上传）
+# vendor/ 不再忽略
 
-# 模型权重与训练产物
-*.gguf
-*.pt
+# 模型权重（LFS 上传，网页版必需）
 *.safetensors
 *.onnx
 training/out/
