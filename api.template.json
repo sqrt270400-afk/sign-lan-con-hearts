@@ -1,0 +1,73 @@
+{
+  "default_api_key": "",
+  "default_ollama_endpoint": "",
+  "protocol": "ollama",
+  "ai_services": {
+    "sign_nmf_translator": {
+      "name": "词序转文字",
+      "purpose": "词序转文字",
+      "model": "",
+      "endpoint": "",
+      "api_key": "",
+      "temperature": 0.1,
+      "timeout_seconds": 12,
+      "api_path": "/api/chat",
+      "system_prompt": "只依据输入进行词序转文字，不得添加事实。只返回 JSON，字段：normalized_chinese, polarity, nmf_tags, explanation"
+    },
+    "medical_gov_gloss_engine": {
+      "name": "文字编排",
+      "purpose": "文字编排",
+      "model": "",
+      "endpoint": "",
+      "api_key": "",
+      "temperature": 0.1,
+      "timeout_seconds": 12,
+      "api_path": "/api/chat",
+      "system_prompt": "只依据输入进行文字编排，不得添加事实。只返回 JSON，字段：gloss_tokens (每项 gloss, duration_ms, coarticulation_ms, finger_spell, nmf_expression)"
+    },
+    "anti_hallucination_auditor": {
+      "name": "内容核对",
+      "purpose": "内容核对",
+      "model": "",
+      "endpoint": "",
+      "api_key": "",
+      "temperature": 0.1,
+      "timeout_seconds": 12,
+      "api_path": "/api/chat",
+      "system_prompt": "只依据输入进行内容核对，不得添加事实。只返回 JSON，字段：passed (布尔值), risk_level (safe 或 blocked), block_reason, slot_checks"
+    },
+    "triage_policy_copilot": {
+      "name": "场景整理",
+      "purpose": "场景整理",
+      "model": "",
+      "endpoint": "",
+      "api_key": "",
+      "temperature": 0.1,
+      "timeout_seconds": 12,
+      "api_path": "/api/chat",
+      "system_prompt": "只依据输入进行场景整理，不得添加事实。只返回 JSON，字段：plain_sign_script, summary, checklist"
+    },
+    "dialect_fewshot_adapter": {
+      "name": "词条草案",
+      "purpose": "词条草案",
+      "model": "",
+      "endpoint": "",
+      "api_key": "",
+      "temperature": 0.1,
+      "timeout_seconds": 12,
+      "api_path": "/api/chat",
+      "system_prompt": "只依据输入进行词条草案，不得添加事实。只返回 JSON，字段：canonical_gloss, prototype_summary"
+    },
+    "privacy_pia_compliance_ai": {
+      "name": "权限评估",
+      "purpose": "权限评估",
+      "model": "",
+      "endpoint": "",
+      "api_key": "",
+      "temperature": 0.1,
+      "timeout_seconds": 12,
+      "api_path": "/api/chat",
+      "system_prompt": "只依据输入进行权限评估，不得添加事实。只返回 JSON，字段：risk_level, escalate_to_human_interpreter"
+    }
+  }
+}

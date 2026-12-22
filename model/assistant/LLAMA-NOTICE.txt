@@ -1,0 +1,10 @@
+指语连心 5.5 · 本机问答
+Qwen/Qwen2.5-0.5B-Instruct · Qwen Team / Alibaba Cloud · Apache-2.0 (LICENSE)
+Source: project LoRA-merged checkpoint training/out/merged_hf/model.safetensors
+SHA-256: a6d76fd098ca34a1d73e4d62cb109d5e2f26c4c89533580290aa05cb389ada5c
+Tokenizer: merged_hf/tokenizer.json, identical to model/assistant/tokenizer.json
+SHA-256: a8506e7111b80c6d8635951a02eab0f4e1a8e4e5772da83846579e97b16f61bf
+Export: training/export_gguf.py, gguf 0.19.0, Q8_0 matrices, float32 vectors.
+signlink-qwen2.5-q8_0.gguf SHA-256: 16c8f7a760e080ee3807b7994a96cdf92712d9b2f0d65418faa330d54daa71f8
+Runtime: llama-cpp-python 0.3.19 (llama.cpp CPU), diskcache 5.6.4.
+No ONNX runtime used by the chat assistant. Historical ONNX training files are not loaded.

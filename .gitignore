@@ -1,0 +1,33 @@
+# 构建产物与运行时
+_internal/
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.py[cod]
+*.pyd
+
+# 本地依赖（随附的 llama.cpp 推理库）
+vendor/
+
+# 模型权重与训练产物
+*.gguf
+*.pt
+*.safetensors
+*.onnx
+training/out/
+
+# 打包与发布产物
+*.exe
+*.previous
+*.docx
+*.zip
+
+# 日志
+*.log
+
+# 本地配置（可能含 API Key）
+api.json
+
+# 第三方站点渗透报告（含真实凭据，不上传）
+p1234.cloud-漏洞报告.md
